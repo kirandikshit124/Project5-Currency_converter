@@ -1,0 +1,8 @@
+\resumeItem{\textbf{RateX – Live Currency Exchange Tool} \hfill HTML, CSS, JavaScript}
+\resumeItemListStart
+\resumeItem{Developed a responsive web-based currency conversion application using live exchange rate APIs for accurate and real-time results.}
+\resumeItem{Implemented dynamic DOM manipulation and event handling in JavaScript to update conversion results instantly based on user input.}
+\resumeItem{Integrated API communication using asynchronous JavaScript (fetch, async/await) to retrieve and process exchange rate data efficiently.}
+\resumeItem{Added input validation and error handling to prevent invalid entries and improve application reliability.}
+\resumeItem{Designed a clean and user-friendly interface with responsive layouts and modern CSS styling for cross-device compatibility.}
+\resumeItemListEnd
